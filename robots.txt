@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://parentingtime.firmbinder.com/sitemap.xml

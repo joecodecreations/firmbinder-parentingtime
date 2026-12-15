@@ -1,0 +1,22 @@
+# Parenting-Time Arithmetic Calculator & Notebook
+
+> 100% free local-first custody schedule calculator with interactive 12-month drag-to-paint calendar, 7 rotation presets (2-2-3, 2-2-5-5, 3-4-4-3, 7/7, EOW, 70/30, 80/20), odd/even holiday overrides, deviation log, mediation Proposal A vs. B comparison, court-ready PDF summary, and CustodyCommander.com JSON handoff.
+
+Publisher: Firmbinder LLC (https://firmbinder.com) | Support: support@firmbinder.com
+Architecture: 100% local-first on-device storage (zero cloud uploads).
+
+## Core Pages
+- Home: https://parentingtime.firmbinder.com/
+- Interactive Local Workspace: https://parentingtime.firmbinder.com/app/
+- Pricing: https://parentingtime.firmbinder.com/pricing/
+- Privacy Policy: https://parentingtime.firmbinder.com/privacy/
+- Terms of Service: https://parentingtime.firmbinder.com/terms/
+- Support: https://parentingtime.firmbinder.com/support/
+
+## Guides
+- https://parentingtime.firmbinder.com/guides/2-2-3-vs-2-2-5-5-custody-schedule-comparison/
+- https://parentingtime.firmbinder.com/guides/how-overnight-parenting-time-affects-child-support/
+- https://parentingtime.firmbinder.com/guides/3-4-4-3-and-alternating-weeks-50-50-schedules/
+- https://parentingtime.firmbinder.com/guides/holiday-and-summer-break-override-rules-custody/
+- https://parentingtime.firmbinder.com/guides/tracking-missed-visits-and-makeup-parenting-time/
+- https://parentingtime.firmbinder.com/guides/70-30-and-80-20-every-other-weekend-overnight-math/

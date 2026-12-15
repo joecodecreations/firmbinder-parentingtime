@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="harborBg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2B4C7E" />
+      <stop offset="100%" stop-color="#172B4A" />
+    </linearGradient>
+    <linearGradient id="tealCell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14B8C4" />
+      <stop offset="100%" stop-color="#0E7490" />
+    </linearGradient>
+    <linearGradient id="amberCell" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+  </defs>
+  <!-- Harbor Indigo Rounded Emblem -->
+  <rect width="128" height="128" rx="28" fill="url(#harborBg)" />
+  <rect x="4" y="4" width="120" height="120" rx="24" stroke="#8EB4E0" stroke-opacity="0.25" stroke-width="2" />
+
+  <!-- Calendar Card Body -->
+  <rect x="20" y="28" width="88" height="72" rx="14" fill="#FFFFFF" />
+  <!-- Top Sky Band -->
+  <path d="M20 42C20 34.268 26.268 28 34 28H94C101.732 28 108 34.268 108 42V47H20V42Z" fill="#EDF4FB" />
+  <line x1="20" y1="47" x2="108" y2="47" stroke="#DCE9F7" stroke-width="2" />
+
+  <!-- Calendar Binding Rings -->
+  <rect x="38" y="19" width="8" height="18" rx="4" fill="#EDF4FB" stroke="#2B4C7E" stroke-width="2.5" />
+  <rect x="82" y="19" width="8" height="18" rx="4" fill="#EDF4FB" stroke="#2B4C7E" stroke-width="2.5" />
+
+  <!-- Split Custody Grid Cells (Parent A Deep Teal & Parent B Warm Amber) -->
+  <rect x="30" y="55" width="14" height="14" rx="4" fill="url(#tealCell)" />
+  <rect x="48" y="55" width="14" height="14" rx="4" fill="url(#tealCell)" />
+  <rect x="66" y="55" width="14" height="14" rx="4" fill="url(#amberCell)" />
+  <rect x="84" y="55" width="14" height="14" rx="4" fill="url(#amberCell)" />
+
+  <rect x="30" y="73" width="14" height="14" rx="4" fill="url(#tealCell)" />
+  <rect x="48" y="73" width="14" height="14" rx="4" fill="url(#amberCell)" />
+  <rect x="66" y="73" width="14" height="14" rx="4" fill="url(#amberCell)" />
+  <rect x="84" y="73" width="14" height="14" rx="4" fill="url(#tealCell)" />
+
+  <!-- Balanced Fulcrum Beam Underneath -->
+  <line x1="34" y1="109" x2="94" y2="109" stroke="#EDF4FB" stroke-width="3.5" stroke-linecap="round" />
+  <circle cx="34" cy="109" r="4" fill="#14B8C4" />
+  <circle cx="94" cy="109" r="4" fill="#F59E0B" />
+  <path d="M64 103L70 115H58L64 103Z" fill="#EDF4FB" />
+</svg>
